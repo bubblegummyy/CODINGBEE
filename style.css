@@ -1,0 +1,85 @@
+body {
+    background: url(img/softblue.jpeg) no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Poppins';
+}
+
+.card {
+    border-radius: 50px;
+}
+
+.card-body {
+    background-color: #628ECB;
+    border-radius: 50px;
+    margin-bottom: 70px;
+    height: 20rem;
+    width: 17rem;
+}
+.logo-img {
+    width: 14rem;
+    animation: pulse 2.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: rotate(15deg) scale(1);
+    }
+    50% {
+        transform: rotate(15deg) scale(1.05);
+    }
+}
+
+.input-field {
+    position: relative;
+}
+
+.form-control {
+    border-radius: 50px;
+}
+
+#toggle-password {
+    position: absolute;
+    font-size: 15px;
+    top: 52%;
+    transform: translateY(-50%);
+    right: 10px;
+    cursor: pointer;
+}
+
+button {
+    border: none;
+    border-radius: 50px;
+    height: 2rem;
+    color: #395886;
+}
+
+button:hover {
+    background-color: #395886;
+    color: #fff;
+    border: none;
+    transition: 0.3s;
+}
+
+.bottom-text {
+    font-size: 10px;
+    color: white;
+}
+
+.title {
+    margin: 1rem;
+}
+
+.logout-btn {
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: #395886;
+    border-radius: 50px;
+    padding: 5px 20px;
+    margin: 1rem;
+}
+
+.logout-btn:hover{
+    background-color: #FFFFFF;
+    color: #395886;
+    transition: 0.3s;
+}
